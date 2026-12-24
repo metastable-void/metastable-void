@@ -37,6 +37,8 @@ Formats understood | (X)HTML, XML, JSON, CSS, SVG, PNG, PDF
 ## My name
 My legal name is Yuka MORI. (My first name is Yuka)
 
+My Christian/baptismal name is Sophia.
+
 ### 真空
 Usually, I am called with '真空' or its variations:
 
